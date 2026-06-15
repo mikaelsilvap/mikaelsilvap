@@ -1,39 +1,92 @@
-Fala, eu sou o Mikael
+# Fala, eu sou o Mikael Aprigio
 
-Desenvolvedor Backend atuando com Node.js e Python em ambientes de produção
-Experiência com sistemas internos, integrações e melhorias contínuas
-Atuo no desenvolvimento de sistemas reais, com foco em backend, integrações e melhoria contínua de aplicações em produção.
+Backend Developer com experiência prática em sistemas internos, APIs, integrações, automações e dados.
 
-## O que eu faço hoje
+Atuo no desenvolvimento e manutenção de aplicações em produção, conectando regras de negócio, sistemas ERP, bancos de dados e dashboards para resolver problemas reais do dia a dia operacional.
+
+---
+
+## Sobre mim
+
+- Backend Developer com foco em Node.js, TypeScript e Python
+- Experiência com APIs, integrações e sistemas internos
+- Vivência com dados, dashboards, automações e regras de negócio
+- Atuação em ambientes de produção, correção de bugs e melhoria contínua
+- Interesse em arquitetura backend, código limpo e aplicações escaláveis
+
+---
+
+## Stack principal
+
+### Backend
+![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-Code-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Automation-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-Framework-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+
+### Banco de dados e ferramentas
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+### Dados e análise
+![Power BI](https://img.shields.io/badge/Power_BI-Dashboards-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-Data-003B57?style=for-the-badge)
+
+---
+
+## O que eu faço na prática
+
 - Desenvolvimento e manutenção de APIs
-- Integração de sistemas (ERP, serviços internos)
-- Correções e otimizações de código em produção
-- Criação de dashboards e manipulação de dados
+- Integração com ERP e serviços internos
+- Correção de bugs e melhorias em sistemas em produção
+- Criação de automações para rotinas operacionais
+- Manipulação, tratamento e análise de dados
+- Construção de dashboards para apoio à tomada de decisão
+- Implementação de regras de negócio em sistemas internos
 
-## Stack
-- Node.js, TypeScript
-- Python
-- PostgreSQL / MySQL
-- REST APIs
+---
 
 ## Experiência prática
 
-### 🔹 Sistemas internos
-- Desenvolvimento e manutenção de APIs em produção
-- Integração com ERP e serviços internos
-- Correção de bugs e melhorias de performance
+### Sistemas internos e integrações
 
-### 🔹 Aplicações e dados
-- Ajustes de regras de negócio e cálculos
-- Criação de dashboards para apoio operacional
-- Manipulação e tratamento de dados
+Tenho experiência trabalhando com aplicações usadas em ambiente corporativo, lidando com manutenção, evolução de funcionalidades, integração entre sistemas e suporte a processos críticos do negócio.
+
+### Dados e automações
+
+Também tenho uma base forte em dados, com experiência em SQL, Power BI, Excel, automações e criação de relatórios para apoiar áreas financeiras, contábeis e operacionais.
+
+### Produção e melhoria contínua
+
+Gosto de atuar próximo de problemas reais: entender a regra de negócio, corrigir gargalos, melhorar fluxos e transformar processos manuais em soluções mais simples, confiáveis e escaláveis.
+
+---
 
 ## Foco atual
-- Arquitetura backend
-- Código limpo e escalável
-- Boas práticas e padrões
 
-## Como eu trabalho
-- Código limpo e legível
-- Foco em manutenção e escalabilidade
-- Experiência com problemas reais em produção
+Atualmente estou aprofundando meus estudos e prática em:
+
+- Arquitetura backend
+- APIs REST
+- NestJS
+- Docker
+- Testes automatizados
+- Boas práticas de código
+- Sistemas escaláveis e manuteníveis
+
+---
+
+## GitHub Stats
+
+![Mikael's GitHub stats](https://github-readme-stats.vercel.app/api?username=mikaelsilvap&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mikaelsilvap&layout=compact&theme=github_dark&hide_border=true)
+
+---
+
+## Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mikael%20Aprigio-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](COLE_AQUI_SEU_LINKEDIN)
+[![GitHub](https://img.shields.io/badge/GitHub-mikaelsilvap-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mikaelsilvap)
