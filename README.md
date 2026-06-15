@@ -36,7 +36,7 @@ Atualmente estou aprofundando minha atuação em backend, arquitetura de aplica�
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### Dados
+### Dados e análise
 
 ![SQL](https://img.shields.io/badge/SQL-Data-003B57?style=flat-square)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
@@ -56,6 +56,22 @@ Atualmente estou aprofundando minha atuação em backend, arquitetura de aplica�
 
 ---
 
+## Experiência prática
+
+### Sistemas internos e integrações
+
+Atuação com aplicações corporativas, manutenção de funcionalidades, integração entre sistemas, apoio a processos críticos e evolução contínua de soluções em produção.
+
+### Dados e automações
+
+Experiência com SQL, Power BI, Excel, Python e automações para tratamento de dados, relatórios e melhoria de processos operacionais.
+
+### Produção e melhoria contínua
+
+Foco em entender a regra de negócio, corrigir gargalos, melhorar fluxos e transformar processos manuais em soluções mais confiáveis e escaláveis.
+
+---
+
 ## Foco atual
 
 - Arquitetura backend
@@ -65,14 +81,6 @@ Atualmente estou aprofundando minha atuação em backend, arquitetura de aplica�
 - Testes automatizados
 - Código limpo e manutenível
 - Sistemas escaláveis
-
----
-
-## GitHub
-
-![Mikael's GitHub stats](https://github-readme-stats.vercel.app/api?username=mikaelsilvap&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mikaelsilvap&layout=compact&theme=github_dark&hide_border=true)
 
 ---
 
